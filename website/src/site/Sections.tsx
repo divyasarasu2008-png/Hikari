@@ -57,7 +57,7 @@ export function DesktopStage() {
             <span className="mac-apple"></span>
             <span>Finder</span><span>File</span><span>Edit</span><span>View</span>
             <span className="mac-bar-right">
-              <img src="/media/hikari-mark.png" alt="" width={14} height={14} /> Thu 9:41
+              <img src="/media/hikari-mark.webp" alt="" width={14} height={14} /> Thu 9:41
             </span>
           </div>
           <div className="mac-wall" />
