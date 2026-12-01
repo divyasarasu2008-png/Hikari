@@ -57,7 +57,7 @@ export function DesktopStage() {
             <span className="mac-apple"></span>
             <span>Finder</span><span>File</span><span>Edit</span><span>View</span>
             <span className="mac-bar-right">
-              <img src="/media/hikari-mark.png" alt="" width={14} height={14} /> Thu 9:41
+              <img src="/media/hikari-mark.webp" alt="" width={14} height={14} /> Thu 9:41
             </span>
           </div>
           <div className="mac-wall" />
@@ -451,7 +451,7 @@ export function FinalCta({ onGet }: { onGet: () => void }) {
   return (
     <section className="sec sec-dark final" aria-labelledby="final-title">
       <div className="wrap final-inner">
-        <img className="final-icon" src="/media/hikari-app-icon.png" alt="" width={120} height={120} loading="lazy" data-reveal />
+        <img className="final-icon" src="/media/hikari-app-icon.webp" alt="" width={120} height={120} loading="lazy" data-reveal />
         <h2 id="final-title" className="final-title" data-split>
           Hikari, <em>for your Mac.</em>
         </h2>
