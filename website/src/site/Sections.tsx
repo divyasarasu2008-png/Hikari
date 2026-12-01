@@ -451,7 +451,7 @@ export function FinalCta({ onGet }: { onGet: () => void }) {
   return (
     <section className="sec sec-dark final" aria-labelledby="final-title">
       <div className="wrap final-inner">
-        <img className="final-icon" src="/media/hikari-app-icon.png" alt="" width={120} height={120} loading="lazy" data-reveal />
+        <img className="final-icon" src="/media/hikari-app-icon.webp" alt="" width={120} height={120} loading="lazy" data-reveal />
         <h2 id="final-title" className="final-title" data-split>
           Hikari, <em>for your Mac.</em>
         </h2>
